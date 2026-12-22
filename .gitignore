@@ -1,0 +1,20 @@
+# Environment secrets
+.env
+backend/.env
+frontend/.env
+
+# Python
+backend/venv/
+**/__pycache__/
+*.pyc
+*.db
+
+# Node / Vite
+frontend/node_modules/
+frontend/dist/
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/
+
